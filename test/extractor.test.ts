@@ -4,7 +4,11 @@ import { dirname, join } from "node:path";
 import { describe, it } from "node:test";
 import { fileURLToPath } from "node:url";
 import { extractLatestAmbuscadeFromHtml } from "../src/ambuscade.ts";
-import { extractSubCampaignsFromHtml, isTopicsDetailUrl } from "../src/detail.ts";
+import {
+  extractDetailSchedulesFromHtml,
+  extractSubCampaignsFromHtml,
+  isTopicsDetailUrl,
+} from "../src/detail.ts";
 import { buildScheduleOutput, mergeScheduleOutputs } from "../src/extractor.ts";
 import { buildIcsCalendar, escapeIcsText, foldIcsLine } from "../src/ics.ts";
 import { parseRssXml } from "../src/rss.ts";
@@ -595,5 +599,90 @@ describe("Ambuscade parsing and ToDo derivation", () => {
     assert.ok(abyssea);
     assert.equal(abyssea.kind, "campaign");
     assert.equal(abyssea.wikiUrl, "https://wiki.ffo.jp/html/30971.html");
+  });
+
+  it("extracts standalone schedule windows from detail_40508.html (New Year event + Chacharoon shop) and derives distinct ToDos", async () => {
+    const html = await loadFixture("detail_40508.html");
+    const detail = extractDetailSchedulesFromHtml(html, {
+      source: "topics",
+      title: "謹賀新年",
+      publishedAt: "2027-01-01T00:00:00+09:00",
+    });
+
+    assert.equal(detail.category, "event");
+    assert.equal(detail.schedules.length, 2);
+    assert.deepEqual(
+      detail.schedules.map((s) => ({ label: s.label, start: s.start, end: s.end })),
+      [
+        {
+          label: "開催期間",
+          start: "2027-01-01T00:00:00+09:00",
+          end: "2027-01-15T23:59:00+09:00",
+        },
+        {
+          label: "Chacharoon 期間限定アイテム販売",
+          start: "2027-01-01T00:00:00+09:00",
+          end: "2027-01-07T23:00:00+09:00",
+        },
+      ],
+    );
+
+    const enriched = mergeScheduleOutputs(null, {
+      schemaVersion: 1,
+      generatedAt: "2027-01-01T00:10:00.000Z",
+      timezone: "Asia/Tokyo",
+      feeds: [],
+      items: [
+        {
+          id: "topics:40508",
+          source: "topics",
+          category: detail.category,
+          title: "謹賀新年",
+          url: "https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html",
+          publishedAt: "2027-01-01T00:00:00+09:00",
+          schedules: detail.schedules,
+          summary: "謹んで年頭のご挨拶を申し上げます。",
+        },
+      ],
+      events: [],
+    });
+
+    assert.equal(enriched.events.length, 2);
+    assert.equal(enriched.todos?.length, 2);
+    assert.deepEqual(
+      enriched.todos?.map((t) => ({ id: t.id, title: t.title, kind: t.kind, end: t.end })),
+      [
+        {
+          id: "todo:topics:40508:event:開催期間",
+          title: "謹賀新年",
+          kind: "event",
+          end: "2027-01-15T23:59:00+09:00",
+        },
+        {
+          id: "todo:topics:40508:event:Chacharoon 期間限定アイテム販売",
+          title: "謹賀新年（Chacharoon 期間限定アイテム販売）",
+          kind: "event",
+          end: "2027-01-07T23:00:00+09:00",
+        },
+      ],
+    );
+
+    // Detail-derived schedules must survive a later merge where RSS incoming has no schedules
+    const incomingEmptyRss = {
+      ...enriched,
+      generatedAt: "2027-01-01T06:10:00.000Z",
+      items: [
+        {
+          ...enriched.items[0]!,
+          category: "notice" as const,
+          schedules: [],
+        },
+      ],
+      events: [],
+    };
+    const reMerged = mergeScheduleOutputs(enriched, incomingEmptyRss);
+    assert.equal(reMerged.items[0]?.category, "event");
+    assert.equal(reMerged.items[0]?.schedules.length, 2);
+    assert.equal(reMerged.generatedAt, enriched.generatedAt);
   });
 });

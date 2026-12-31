@@ -17,7 +17,7 @@ The project separates official announcements from player actions across two laye
 | --- | --- | --- |
 | PlayOnline TOPICS (RSS 1.0) | `https://www.playonline.com/pcd2/topics/ff11/topics.xml` | Campaigns, events, next version update notices |
 | PlayOnline INFORMATION (RSS 1.0) | `https://www.playonline.com/ff11/polnews/news.xml` | Maintenance, monthly processing, hotfix updates |
-| TOPICS Detail Pages | `https://www.playonline.com/pcd2/topics/ff11/detail/{id}/detail.html` | Sub-campaign names (`<p class="tp_h4">` containing `キャンペーン`) and official section headings (`<strong>【...】</strong>`) |
+| TOPICS Detail Pages | `https://www.playonline.com/pcd2/topics/ff11/detail/{id}/detail.html` | Sub-campaign names (`<p class="tp_h4">` containing `キャンペーン`), official section headings (`<strong>【...】</strong>`), and schedule windows omitted from RSS excerpts (e.g. New Year event notices) |
 | FF11 用語辞典 (Campaign Index) | `https://wiki.ffo.jp/html/34921.html` | Exact-match wiki links for parent campaigns and sub-campaigns (follows matching parent wiki pages; no search fallback) |
 | FF11 用語辞典 (Ambuscade) | `https://wiki.ffo.jp/html/35476.html` | Latest monthly Ambuscade update date, Chapter 1/2 NM names, and related wiki links |
 

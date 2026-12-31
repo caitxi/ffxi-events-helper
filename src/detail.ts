@@ -1,6 +1,8 @@
+import { classifyItem } from "./classifier.ts";
 import { DEFAULT_TIMEOUT_MS, DEFAULT_USER_AGENT } from "./config.ts";
-import { decodeHtmlEntities, normalizeSpaces } from "./text.ts";
-import type { SubCampaign } from "./types.ts";
+import { extractSchedules, type ReferenceDate } from "./schedule-parser.ts";
+import { decodeHtmlEntities, htmlToLines, normalizeSpaces } from "./text.ts";
+import type { EventCategory, FeedSourceId, ScheduleWindow, SubCampaign } from "./types.ts";
 
 const TOPICS_DETAIL_URL_RE =
   /^https:\/\/www\.playonline\.com\/pcd2\/topics\/ff11\/detail\/\d+\/detail\.html$/i;
@@ -49,16 +51,67 @@ export function extractSubCampaignsFromHtml(html: string): SubCampaign[] {
   return results;
 }
 
+/** Extract the inner HTML of `<div class="topics-detail">` before the footer nav gutter. */
+export function extractTopicsDetailBodyHtml(html: string): string {
+  const startMatch = html.match(/<div\b[^>]*\bclass\s*=\s*["'][^"']*\btopics-detail\b[^"']*["'][^>]*>/i);
+  if (!startMatch || startMatch.index === undefined) {
+    return html;
+  }
+  const afterStart = html.slice(startMatch.index + startMatch[0].length);
+  const gutterIdx = afterStart.search(/<div\b[^>]*\bclass\s*=\s*["'][^"']*\bgutter\b[^"']*["'][^>]*>/i);
+  const chunk = gutterIdx >= 0 ? afterStart.slice(0, gutterIdx) : afterStart;
+  return chunk
+    .replace(/<i\b[^>]*\bclass\s*=\s*["'][^"']*\bright-arrow-label\b[^"']*["'][^>]*>[\s\S]*?<\/i>/i, "")
+    .replace(/<h4\b[^>]*\bclass\s*=\s*["'][^"']*\btx_topics_tl\b[^"']*["'][^>]*>[\s\S]*?<\/h4>/i, "");
+}
+
+function parseRefFromIso(publishedAt: string | null): ReferenceDate {
+  const match = publishedAt?.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!match?.[1] || !match[2] || !match[3]) {
+    return { year: null, month: null, day: null };
+  }
+  return {
+    year: Number.parseInt(match[1], 10),
+    month: Number.parseInt(match[2], 10),
+    day: Number.parseInt(match[3], 10),
+  };
+}
+
+export interface DetailScheduleExtraction {
+  category: EventCategory;
+  schedules: ScheduleWindow[];
+}
+
+/**
+ * Extract schedule windows and re-evaluate category from a PlayOnline TOPICS detail page HTML.
+ * Used when the RSS feed excerpt omits schedule dates (e.g. New Year greeting + event announcements).
+ */
+export function extractDetailSchedulesFromHtml(
+  html: string,
+  item: { source: FeedSourceId; title: string; publishedAt: string | null },
+): DetailScheduleExtraction {
+  const bodyHtml = extractTopicsDetailBodyHtml(html);
+  const lines = htmlToLines(bodyHtml);
+  const plainText = lines.map((l) => l.text).join("\n");
+  const ref = parseRefFromIso(item.publishedAt);
+  let category = classifyItem(item.source, item.title, plainText);
+  const schedules = extractSchedules(lines, category, ref);
+  if (schedules.length > 0 && category === "notice") {
+    category = "event";
+  }
+  return { category, schedules };
+}
+
 export interface FetchDetailOptions {
   timeoutMs?: number;
   userAgent?: string;
 }
 
-/** Fetch a TOPICS detail HTML page and extract its sub-campaigns. */
-export async function fetchSubCampaigns(
+/** Fetch raw HTML of a PlayOnline TOPICS detail page. */
+export async function fetchTopicsDetailHtml(
   url: string,
   options: FetchDetailOptions = {},
-): Promise<SubCampaign[]> {
+): Promise<string> {
   const timeoutMs = options.timeoutMs ?? DEFAULT_TIMEOUT_MS;
   const userAgent = options.userAgent ?? DEFAULT_USER_AGENT;
 
@@ -78,9 +131,17 @@ export async function fetchSubCampaigns(
       throw new Error(`HTTP ${response.status}`);
     }
 
-    const html = await response.text();
-    return extractSubCampaignsFromHtml(html);
+    return await response.text();
   } finally {
     clearTimeout(timer);
   }
+}
+
+/** Fetch a TOPICS detail HTML page and extract its sub-campaigns. */
+export async function fetchSubCampaigns(
+  url: string,
+  options: FetchDetailOptions = {},
+): Promise<SubCampaign[]> {
+  const html = await fetchTopicsDetailHtml(url, options);
+  return extractSubCampaignsFromHtml(html);
 }

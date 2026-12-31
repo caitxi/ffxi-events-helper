@@ -3,7 +3,9 @@ import { fetchLatestAmbuscade, type FetchAmbuscadeOptions } from "./ambuscade.ts
 import { classifyItem } from "./classifier.ts";
 import { OFFICIAL_FEEDS, type FeedDefinition } from "./config.ts";
 import {
-  fetchSubCampaigns,
+  extractDetailSchedulesFromHtml,
+  extractSubCampaignsFromHtml,
+  fetchTopicsDetailHtml,
   isTopicsDetailUrl,
   type FetchDetailOptions,
 } from "./detail.ts";
@@ -279,6 +281,12 @@ export function mergeScheduleOutputs(
     const prev = itemsById.get(item.id);
     if (prev && prev.publishedAt === item.publishedAt) {
       const mergedItem: ScheduleItem = { ...item };
+      if (mergedItem.schedules.length === 0 && prev.schedules.length > 0) {
+        mergedItem.schedules = prev.schedules;
+        if (mergedItem.category === "notice" && prev.category !== "notice") {
+          mergedItem.category = prev.category;
+        }
+      }
       if (!mergedItem.wikiUrl && prev.wikiUrl) {
         mergedItem.wikiUrl = prev.wikiUrl;
       }
@@ -343,8 +351,10 @@ export interface EnrichDetailsResult {
 }
 
 /**
- * Fetch TOPICS detail pages for campaign items to populate `subCampaigns`.
- * Reuses existing `subCampaigns` when `existing` has the same `publishedAt`.
+ * Fetch TOPICS detail pages for campaign items (to populate `subCampaigns`)
+ * and for TOPICS items with no schedules in the RSS excerpt (to recover schedules
+ * that only appear on the detail page, such as New Year event notices).
+ * Reuses cached values when `existing` has the same `publishedAt`.
  * Failures on individual detail pages are logged as warnings and skipped.
  */
 export async function enrichCampaignDetails(
@@ -364,41 +374,75 @@ export async function enrichCampaignDetails(
   const items: ScheduleItem[] = [];
 
   for (const item of output.items) {
-    if (item.category !== "campaign" || !isTopicsDetailUrl(item.url)) {
+    const isCampaign = item.category === "campaign";
+    const needsDetailSchedule = item.schedules.length === 0;
+    if ((!isCampaign && !needsDetailSchedule) || !isTopicsDetailUrl(item.url)) {
       items.push(item);
       continue;
     }
 
     const prev = existingById.get(item.id);
-    const hasAllSections =
-      prev?.subCampaigns &&
-      prev.subCampaigns.length > 0 &&
-      prev.subCampaigns.every((s) => s.section !== undefined);
-    if (prev?.publishedAt === item.publishedAt && prev.subCampaigns && prev.subCampaigns.length > 0 && hasAllSections) {
-      subCampaignCount += prev.subCampaigns.length;
-      const kept: ScheduleItem = { ...item, subCampaigns: prev.subCampaigns };
+    const samePublished = prev?.publishedAt === item.publishedAt;
+
+    if (isCampaign) {
+      const hasAllSections =
+        prev?.subCampaigns &&
+        prev.subCampaigns.length > 0 &&
+        prev.subCampaigns.every((s) => s.section !== undefined);
+      const hasSchedules = !needsDetailSchedule || Boolean(prev?.schedules && prev.schedules.length > 0);
+      if (samePublished && prev?.subCampaigns && prev.subCampaigns.length > 0 && hasAllSections && hasSchedules) {
+        subCampaignCount += prev.subCampaigns.length;
+        const kept: ScheduleItem = { ...item, subCampaigns: prev.subCampaigns };
+        if (needsDetailSchedule && prev.schedules.length > 0) {
+          kept.schedules = prev.schedules;
+        }
+        if (!kept.wikiUrl && prev.wikiUrl) kept.wikiUrl = prev.wikiUrl;
+        items.push(kept);
+        continue;
+      }
+    } else if (samePublished && prev && prev.schedules.length > 0) {
+      const kept: ScheduleItem = {
+        ...item,
+        category: prev.category,
+        schedules: prev.schedules,
+      };
       if (!kept.wikiUrl && prev.wikiUrl) kept.wikiUrl = prev.wikiUrl;
+      if (prev.subCampaigns && prev.subCampaigns.length > 0) {
+        kept.subCampaigns = prev.subCampaigns;
+        subCampaignCount += prev.subCampaigns.length;
+      }
       items.push(kept);
       continue;
     }
 
     try {
-      const subCampaigns = await fetchSubCampaigns(item.url, options);
+      const html = await fetchTopicsDetailHtml(item.url, options);
       fetchedCount += 1;
-      if (subCampaigns.length > 0) {
-        subCampaignCount += subCampaigns.length;
-        const mergedSubs =
-          prev?.publishedAt === item.publishedAt
-            ? (mergeSubCampaigns(prev.subCampaigns, subCampaigns) ?? subCampaigns)
-            : subCampaigns;
-        const updated: ScheduleItem = { ...item, subCampaigns: mergedSubs };
-        if (prev?.publishedAt === item.publishedAt && !updated.wikiUrl && prev.wikiUrl) {
-          updated.wikiUrl = prev.wikiUrl;
-        }
-        items.push(updated);
-      } else {
-        items.push(item);
+
+      const updated: ScheduleItem = { ...item };
+      if (samePublished && !updated.wikiUrl && prev?.wikiUrl) {
+        updated.wikiUrl = prev.wikiUrl;
       }
+
+      if (needsDetailSchedule) {
+        const detailResult = extractDetailSchedulesFromHtml(html, item);
+        if (detailResult.schedules.length > 0) {
+          updated.schedules = detailResult.schedules;
+          updated.category = detailResult.category;
+        }
+      }
+
+      if (updated.category === "campaign") {
+        const subCampaigns = extractSubCampaignsFromHtml(html);
+        if (subCampaigns.length > 0) {
+          subCampaignCount += subCampaigns.length;
+          updated.subCampaigns = samePublished
+            ? (mergeSubCampaigns(prev?.subCampaigns, subCampaigns) ?? subCampaigns)
+            : subCampaigns;
+        }
+      }
+
+      items.push(updated);
     } catch (error: unknown) {
       console.error(
         `Warning: failed to fetch detail page for ${item.id} (${item.url}): ${

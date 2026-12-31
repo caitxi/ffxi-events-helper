@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T10:10:33.936Z",
+  "generatedAt": "2026-12-31T15:27:37.386Z",
   "timezone": "Asia/Tokyo",
   "feeds": [
     {
@@ -8,17 +8,46 @@
       "url": "https://www.playonline.com/pcd2/topics/ff11/topics.xml",
       "title": "ファイナルファンタジーXI 公式サイト トピックス",
       "itemCount": 10,
-      "fetchedAt": "2026-12-31T10:10:33.926Z"
+      "fetchedAt": "2026-12-31T15:27:37.384Z"
     },
     {
       "id": "polnews",
       "url": "https://www.playonline.com/ff11/polnews/news.xml",
       "title": "ファイナルファンタジーXI 公式サイト インフォメーション",
       "itemCount": 5,
-      "fetchedAt": "2026-12-31T10:10:33.934Z"
+      "fetchedAt": "2026-12-31T15:27:37.377Z"
     }
   ],
   "items": [
+    {
+      "id": "topics:40508",
+      "source": "topics",
+      "category": "event",
+      "title": "謹賀新年",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "schedules": [
+        {
+          "label": "開催期間",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2027-01-01T00:00:00+09:00",
+          "end": "2027-01-15T23:59:00+09:00",
+          "approximate": true,
+          "raw": "2027年1月1日（金）0:00頃 ～ 1月15日（金）23:59頃"
+        },
+        {
+          "label": "Chacharoon 期間限定アイテム販売",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2027-01-01T00:00:00+09:00",
+          "end": "2027-01-07T23:00:00+09:00",
+          "approximate": true,
+          "raw": "2027年1月1日（金）0:00頃 ～ 1月7日（木）23:00頃"
+        }
+      ],
+      "summary": "謹んで年頭のご挨拶を申し上げます。 『ファイナルファンタジーXI』は今年で運営開始から25周年を迎えます。 ここまで長く運営を続けてこられたのも、いつも応援してくださっている冒険者の皆さんのおかげです。誠にありがとうございます。 昨年は「冒険の基盤の拡充」をメインテーマにいくつかのアップデートを行ってきました。そして、このテーマをかたちにするべく”冒険の土台を整える施策”、”新しい体験を味わえる施策”として、以下の項目に注力しています。 ■基盤をより強固にする施策 新規で始…"
+    },
     {
       "id": "polnews:news27856",
       "source": "polnews",
@@ -644,6 +673,36 @@
       "publishedAt": "2026-12-29T23:50:15+09:00"
     },
     {
+      "itemId": "topics:40508",
+      "source": "topics",
+      "category": "event",
+      "itemTitle": "謹賀新年",
+      "label": "開催期間",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2027年1月1日（金）0:00頃 ～ 1月15日（金）23:59頃",
+      "publishedAt": "2027-01-01T00:00:00+09:00"
+    },
+    {
+      "itemId": "topics:40508",
+      "source": "topics",
+      "category": "event",
+      "itemTitle": "謹賀新年",
+      "label": "Chacharoon 期間限定アイテム販売",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-07T23:00:00+09:00",
+      "approximate": true,
+      "raw": "2027年1月1日（金）0:00頃 ～ 1月7日（木）23:00頃",
+      "publishedAt": "2027-01-01T00:00:00+09:00"
+    },
+    {
       "itemId": "topics:40545",
       "source": "topics",
       "category": "update",
@@ -1107,6 +1166,34 @@
       "approximate": true,
       "raw": "2026年12月31日(木) 23:50頃より 2027年1月1日(金) 2:00頃まで",
       "officialUrl": "https://www.playonline.com/ff11/polnews/news27856.shtml"
+    },
+    {
+      "id": "todo:topics:40508:event:開催期間",
+      "parentId": "topics:40508",
+      "parentTitle": "謹賀新年",
+      "sourceEventId": "topics:40508",
+      "kind": "event",
+      "title": "謹賀新年",
+      "precision": "datetime",
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-15T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2027年1月1日（金）0:00頃 ～ 1月15日（金）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html"
+    },
+    {
+      "id": "todo:topics:40508:event:Chacharoon 期間限定アイテム販売",
+      "parentId": "topics:40508",
+      "parentTitle": "謹賀新年",
+      "sourceEventId": "topics:40508",
+      "kind": "event",
+      "title": "謹賀新年（Chacharoon 期間限定アイテム販売）",
+      "precision": "datetime",
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-07T23:00:00+09:00",
+      "approximate": true,
+      "raw": "2027年1月1日（金）0:00頃 ～ 1月7日（木）23:00頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html"
     },
     {
       "id": "todo:topics:40545:update:1",

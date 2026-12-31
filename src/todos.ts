@@ -263,13 +263,15 @@ export function deriveTodos(output: ScheduleOutput): TodoItem[] {
 
     // 6. Limited-time / seasonal events
     if (ev.category === "event") {
+      const displayTitle =
+        label && !GENERIC_LABELS.has(label) ? `${title}（${label}）` : title;
       const todo: TodoItem = {
         id: `todo:${ev.itemId}:event:${label || "main"}`,
         parentId: ev.itemId,
         parentTitle: title,
         sourceEventId: ev.itemId,
         kind: "event",
-        title,
+        title: displayTitle,
         precision: ev.precision,
         start: ev.start,
         end: ev.end,
@@ -285,13 +287,15 @@ export function deriveTodos(output: ScheduleOutput): TodoItem[] {
 
     // 7. Standalone campaign without sub-campaigns
     if (ev.category === "campaign") {
+      const displayTitle =
+        label && !GENERIC_LABELS.has(label) ? `${title}（${label}）` : title;
       const todo: TodoItem = {
         id: `todo:${ev.itemId}:campaign:${label || "main"}`,
         parentId: ev.itemId,
         parentTitle: title,
         sourceEventId: ev.itemId,
         kind: "campaign",
-        title,
+        title: displayTitle,
         precision: ev.precision,
         start: ev.start,
         end: ev.end,

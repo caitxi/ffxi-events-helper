@@ -204,4 +204,34 @@ CATEGORIES:メンテナンス
 URL:https://www.playonline.com/ff11/polnews/news27856.shtml
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:topics-40508-3bb50522a83ec2ab@ffxi-events-helper.local
+DTSTAMP:20261231T150000Z
+DTSTART:20261231T150000Z
+DTEND:20270115T145900Z
+SUMMARY:謹賀新年
+DESCRIPTION:種別: イベント\n項目: 開催期間\n期間表記: 2027
+ 年1月1日（金）0:00頃 ～ 1月15日（金）23:59頃\n※開始・
+ 終了時刻は前後する可能性があります。\n出典: PlayOnline
+  TOPICS\n公式ページ: https://www.playonline.com/pcd2/topics/ff11/deta
+ il/40508/detail.html
+CATEGORIES:イベント
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40508-e19be46b05947ce3@ffxi-events-helper.local
+DTSTAMP:20261231T150000Z
+DTSTART:20261231T150000Z
+DTEND:20270107T140000Z
+SUMMARY:謹賀新年（Chacharoon 期間限定アイテム販売）
+DESCRIPTION:種別: イベント\n項目: Chacharoon 期間限定アイテ
+ ム販売\n期間表記: 2027年1月1日（金）0:00頃 ～ 1月7日（
+ 木）23:00頃\n※開始・終了時刻は前後する可能性があり
+ ます。\n出典: PlayOnline TOPICS\n公式ページ: https://www.playonl
+ ine.com/pcd2/topics/ff11/detail/40508/detail.html
+CATEGORIES:イベント
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40508/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

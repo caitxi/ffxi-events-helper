@@ -47,6 +47,42 @@ const TRAILING_RANGE_CONNECTOR_RE = /(?:[～〜~]|−|－|–|—|から|より)
 
 const KNOWN_POINT_LABEL_RE = /^(?:日時|実施日時|開催日時|予定日時|メンテナンス日時|作業日時)$/;
 
+const STANDALONE_SCHEDULE_LABEL_RE =
+  /^(?:開催期間|実施期間|受け渡し期間|販売期間|配布期間|交換期間|ポイント付与期間|ポイント交換期間|イベント期間|キャンペーン期間|日時|実施日時|開催日時|予定日時|メンテナンス日時|作業日時)$/;
+
+const GENERIC_SCHEDULE_LABEL_RE = /^(?:開催期間|実施期間|日時)$/;
+
+function resolveDuplicateGenericLabel(
+  baseLabel: string,
+  contextText: string | null,
+  existing: ScheduleWindow[],
+): string {
+  if (!GENERIC_SCHEDULE_LABEL_RE.test(baseLabel)) {
+    return baseLabel;
+  }
+  const sameCount = existing.filter((s) => s.label === baseLabel).length;
+  if (sameCount === 0) {
+    return baseLabel;
+  }
+
+  if (contextText) {
+    const npcMatch = contextText.match(/NPC\s*[”"「]?([A-Za-z][A-Za-z0-9_'\- ]{1,30})[”"」]?/);
+    const npcName = npcMatch?.[1]?.trim();
+    if (/期間限定アイテム/.test(contextText)) {
+      return npcName ? `${npcName} 期間限定アイテム販売` : "期間限定アイテム販売";
+    }
+    if (npcName && /販売/.test(contextText)) {
+      return `${npcName} アイテム販売`;
+    }
+    const quotedMatch = contextText.match(/「([^」]{2,30})」/);
+    if (quotedMatch?.[1]) {
+      return quotedMatch[1].trim();
+    }
+  }
+
+  return `${baseLabel} (${sameCount + 1})`;
+}
+
 function isValidMonthDay(month: number, day: number): boolean {
   return month >= 1 && month <= 12 && day >= 1 && day <= 31;
 }
@@ -315,6 +351,8 @@ export function extractSchedules(
   const schedules: ScheduleWindow[] = [];
   let pendingLabel: string | null = null;
   let pendingLabelHref: string | undefined;
+  let pendingContext: string | null = null;
+  let lastContextText: string | null = null;
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
@@ -326,24 +364,36 @@ export function extractSchedules(
     if (/^=+$/.test(line.text)) {
       pendingLabel = null;
       pendingLabelHref = undefined;
+      pendingContext = null;
       continue;
     }
 
     const kv = parseLabelValueLine(line.text);
+    const normalizedStandalone = normalizeLabel(line.text);
+    if (!kv && STANDALONE_SCHEDULE_LABEL_RE.test(normalizedStandalone)) {
+      pendingLabel = normalizedStandalone;
+      pendingLabelHref = line.href;
+      pendingContext = lastContextText;
+      continue;
+    }
+
     let candidateText = line.text;
     let label: string | null = pendingLabel;
     let labelHref: string | undefined = pendingLabelHref;
+    let contextForLabel: string | null = pendingContext;
     let isKnownPointLabel = label !== null && KNOWN_POINT_LABEL_RE.test(label);
     let consumedLines = 1;
 
     if (kv) {
       label = kv.label;
       labelHref = line.href;
+      contextForLabel = lastContextText;
       isKnownPointLabel = KNOWN_POINT_LABEL_RE.test(label);
 
       if (kv.value.length === 0) {
         pendingLabel = label;
         pendingLabelHref = labelHref;
+        pendingContext = contextForLabel;
         continue;
       }
       candidateText = kv.value;
@@ -360,9 +410,10 @@ export function extractSchedules(
     // This prevents extracting stray prose mentions like "2026年10月2日～18日に実施したアンケート".
     let parsed: ScheduleWindow | null = null;
     if (label !== null) {
-      parsed = parseRangeText(candidateText, label, ref);
+      const resolvedLabel = resolveDuplicateGenericLabel(label, contextForLabel, schedules);
+      parsed = parseRangeText(candidateText, resolvedLabel, ref);
       if (!parsed && isKnownPointLabel) {
-        parsed = parsePointText(candidateText, label, ref);
+        parsed = parsePointText(candidateText, resolvedLabel, ref);
       }
     }
 
@@ -381,6 +432,7 @@ export function extractSchedules(
       schedules.push(parsed);
       pendingLabel = null;
       pendingLabelHref = undefined;
+      pendingContext = null;
       i += consumedLines - 1;
       continue;
     }
@@ -389,10 +441,13 @@ export function extractSchedules(
     if (kv) {
       pendingLabel = null;
       pendingLabelHref = undefined;
+      pendingContext = null;
     } else if (!/^※/.test(line.text) && !/^https?:\/\//i.test(line.text)) {
       // Clear stale pending label on intervening prose lines
       pendingLabel = null;
       pendingLabelHref = undefined;
+      pendingContext = null;
+      lastContextText = line.text;
     }
   }
 

@@ -22,7 +22,11 @@ export function classifyItem(
     return "campaign";
   }
 
-  if (/ボナンザ|イベント|ヴァナ・バウト|再調査せよ|ジュノ大公|アニバーサリー/.test(title)) {
+  if (
+    /ボナンザ|イベント|ヴァナ・バウト|再調査せよ|ジュノ大公|アニバーサリー|謹賀新年|星芒祭|ヴァレンティオン|ひなまつり|エッグハント|練武祭|あますず祭り|ハロウィン/.test(
+      title,
+    )
+  ) {
     return "event";
   }
 

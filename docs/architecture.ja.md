@@ -17,7 +17,7 @@
 | --- | --- | --- |
 | PlayOnline TOPICS (RSS 1.0) | `https://www.playonline.com/pcd2/topics/ff11/topics.xml` | キャンペーン・イベント・次回バージョンアップ予告 |
 | PlayOnline INFORMATION (RSS 1.0) | `https://www.playonline.com/ff11/polnews/news.xml` | メンテナンス・月次処理・更新情報 |
-| TOPICS 詳細ページ | `https://www.playonline.com/pcd2/topics/ff11/detail/{id}/detail.html` | 個別サブキャンペーン名（`キャンペーン` を含む `<p class="tp_h4">`）と公式分類見出し（`<strong>【...】</strong>`） |
+| TOPICS 詳細ページ | `https://www.playonline.com/pcd2/topics/ff11/detail/{id}/detail.html` | 個別サブキャンペーン名（`キャンペーン` を含む `<p class="tp_h4">`）・公式分類見出し（`<strong>【...】</strong>`）、および RSS 抜粋に載らない開催期間（謹賀新年など）の補完 |
 | FF11 用語辞典（キャンペーン一覧） | `https://wiki.ffo.jp/html/34921.html` | 親キャンペーン・サブキャンペーンへの完全一致リンク補完（一致した親ページも辿る。検索フォールバックなし） |
 | FF11 用語辞典（アンバスケード） | `https://wiki.ffo.jp/html/35476.html` | 最新月のアンバスケード更新日・一章／二章対象 NM・関連リンク |
 

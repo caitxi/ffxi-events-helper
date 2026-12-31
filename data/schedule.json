@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:27:37.386Z",
+  "generatedAt": "2026-12-31T18:58:13.661Z",
   "timezone": "Asia/Tokyo",
   "feeds": [
     {
@@ -8,14 +8,14 @@
       "url": "https://www.playonline.com/pcd2/topics/ff11/topics.xml",
       "title": "ファイナルファンタジーXI 公式サイト トピックス",
       "itemCount": 10,
-      "fetchedAt": "2026-12-31T15:27:37.384Z"
+      "fetchedAt": "2026-12-31T18:58:13.652Z"
     },
     {
       "id": "polnews",
       "url": "https://www.playonline.com/ff11/polnews/news.xml",
       "title": "ファイナルファンタジーXI 公式サイト インフォメーション",
       "itemCount": 5,
-      "fetchedAt": "2026-12-31T15:27:37.377Z"
+      "fetchedAt": "2026-12-31T18:58:13.660Z"
     }
   ],
   "items": [
@@ -54,7 +54,7 @@
       "category": "maintenance",
       "title": "月次処理作業実施のお知らせ(12/31)",
       "url": "https://www.playonline.com/ff11/polnews/news27856.shtml",
-      "publishedAt": "2026-12-29T23:50:15+09:00",
+      "publishedAt": "2026-12-29T23:50:22+09:00",
       "schedules": [
         {
           "label": "日時",
@@ -670,7 +670,7 @@
       "end": "2027-01-01T02:00:00+09:00",
       "approximate": true,
       "raw": "2026年12月31日(木) 23:50頃より 2027年1月1日(金) 2:00頃まで",
-      "publishedAt": "2026-12-29T23:50:15+09:00"
+      "publishedAt": "2026-12-29T23:50:22+09:00"
     },
     {
       "itemId": "topics:40508",

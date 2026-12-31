@@ -1,0 +1,1130 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-31T10:10:33.936Z",
+  "timezone": "Asia/Tokyo",
+  "feeds": [
+    {
+      "id": "topics",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/topics.xml",
+      "title": "ファイナルファンタジーXI 公式サイト トピックス",
+      "itemCount": 10,
+      "fetchedAt": "2026-12-31T10:10:33.926Z"
+    },
+    {
+      "id": "polnews",
+      "url": "https://www.playonline.com/ff11/polnews/news.xml",
+      "title": "ファイナルファンタジーXI 公式サイト インフォメーション",
+      "itemCount": 5,
+      "fetchedAt": "2026-12-31T10:10:33.934Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "polnews:news27856",
+      "source": "polnews",
+      "category": "maintenance",
+      "title": "月次処理作業実施のお知らせ(12/31)",
+      "url": "https://www.playonline.com/ff11/polnews/news27856.shtml",
+      "publishedAt": "2026-12-29T23:50:15+09:00",
+      "schedules": [
+        {
+          "label": "日時",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-31T23:50:00+09:00",
+          "end": "2027-01-01T02:00:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月31日(木) 23:50頃より 2027年1月1日(金) 2:00頃まで"
+        }
+      ],
+      "summary": "下記日時におきまして、入退会等を管理しているサーバーの月次処理作業を実施いたします。 この間、「スクウェア・エニックス アカウント」へ移行されていない場合、プレイオンラインの退会のお手続きができません。 なお、現在登録されている支払方法が無効になっているなど、お支払い方法の変更が必要な場合、たとえゲームをプレイ中であっても月次処理時間中に自動的にコンテンツIDが解約され、ゲームから切断されます。継続してのご利用を希望される場合は、「スクウェア・エニックス アカウント」への移…"
+    },
+    {
+      "id": "topics:40545",
+      "source": "topics",
+      "category": "update",
+      "title": "次回バージョンアップのお知らせ",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40545/detail.html",
+      "publishedAt": "2026-12-28T17:00:00+09:00",
+      "schedules": [
+        {
+          "label": "予定時期",
+          "kind": "approximate",
+          "precision": "month_part",
+          "start": null,
+          "end": null,
+          "approximate": true,
+          "approxMonth": 1,
+          "approxPart": "mid",
+          "raw": "1月中旬予定",
+          "approxYear": 2027
+        }
+      ],
+      "summary": "次回のバージョンアップは、1月中旬予定です。 1月のバージョンアップでは、「フェイスアセンド」のアップデートとして、フェイスポイントの各項目に割り振れるポイント上限が引き上げられます。"
+    },
+    {
+      "id": "topics:40554",
+      "source": "topics",
+      "category": "event",
+      "title": "「24.5周年記念ノマドモグボナンザ」当せん番号発表！",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40554/detail.html",
+      "publishedAt": "2026-12-24T17:00:00+09:00",
+      "schedules": [
+        {
+          "label": "受け渡し期間",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-24T17:00:00+09:00",
+          "end": "2027-01-07T23:59:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月24日（木）17:00頃 ～ 2027年1月7日（木）23:59頃"
+        }
+      ],
+      "summary": "厳正なる抽選の結果、24.5周年記念ノマドモグボナンザの当せん番号が決定しました！ 24.5周年記念ノマドモグボナンザの抽選結果は、「ファイナルファンタジーXI」ログイン時のシステムメッセージか、 “Bonanza Moogle”からご確認ください。 なお、賞品／賞金を受け取られる際は、24.5周年記念ノマドモグボナンザの刻印が入ったボナンザマーブルIIを“Bonanza Moogle”にトレードしてください。 受け渡し期間： 2026年12月24日（木）17:00頃 ～ …"
+    },
+    {
+      "id": "topics:40551",
+      "source": "topics",
+      "category": "campaign",
+      "title": "年末年始の「ウェルカムバック＆ディスカウントキャンペーン」本日スタート！",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html",
+      "publishedAt": "2026-12-23T17:00:00+09:00",
+      "schedules": [
+        {
+          "label": "ウェルカムバックキャンペーン",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-23T17:00:00+09:00",
+          "end": "2027-01-06T17:00:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月6日（水）17:00頃"
+        },
+        {
+          "label": "ディスカウントキャンペーン",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-23T17:00:00+09:00",
+          "end": "2027-01-15T17:00:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月15日（金）17:00頃"
+        }
+      ],
+      "summary": "本日から「ウェルカムバック＆ディスカウントキャンペーン」がスタートします！ お得に冒険を再開、あるいは新たにスタートできるこの期間を活用して、ヴァナ・ディールでの年末年始を楽しんでみてはいかがですか。 ウェルカムバックキャンペーン： 2026年12月23日（水）17:00頃 ～ 2027年1月6日（水）17:00頃 ※キャンペーンの詳細は『こちら』をご覧ください。 ヴァナ・ディールコレクション（DL版） 64%OFF！ キャラクターワールド移転 50%OFF！ ディスカウン…"
+    },
+    {
+      "id": "topics:40535",
+      "source": "topics",
+      "category": "notice",
+      "title": "ファイナルファンタジーXI フリートライアルのスターターガイドができました！",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40535/detail.html",
+      "publishedAt": "2026-12-22T17:00:00+09:00",
+      "schedules": [],
+      "summary": "これからファイナルファンタジーXIを始める方がスムーズに冒険をスタートできるよう、フリートライアルのスターターガイドを公開しました。ゲームのダウンロードからアカウントの作成、設定の変更方法など、フリートライアルを遊べるようになるまでの流れをわかりやすく解説しています。 さらに、プレイ序盤のヒント集も掲載していますので、一足先に冒険を始めている初心者の方もチェックしてみてください！ 2026年9月からは「ファイナルファンタジーXI for Windows® フリートライアル」…"
+    },
+    {
+      "id": "polnews:news27855",
+      "source": "polnews",
+      "category": "notice",
+      "title": "年末年始のサポート対応について",
+      "url": "https://www.playonline.com/ff11/polnews/news27855.shtml",
+      "publishedAt": "2026-12-22T12:00:20+09:00",
+      "schedules": [
+        {
+          "label": "休業期間",
+          "kind": "range",
+          "precision": "date",
+          "start": "2026-12-29",
+          "end": "2027-01-03",
+          "approximate": false,
+          "raw": "2026年12月29日(火)より2027年1月3日(日)まで"
+        }
+      ],
+      "summary": "年末年始のサポート対応に関しまして、下記のとおりご案内させていただきます。 ■電話窓口およびチャットサポート窓口 休業期間：2026年12月29日(火)より2027年1月3日(日)まで ■メール対応窓口 年末年始もメール対応は行いますが、回答に時間を要する場合がありますので、あらかじめご了承ください。 ■ゲームマスター(ゲーム内サポート) 年末年始も平常どおり24時間サポートを行います。 ※郵便物・宅配物の取扱いについて 年末年始の弊社サポート宛の郵便物・宅配物は、郵便局・…"
+    },
+    {
+      "id": "topics:40542",
+      "source": "topics",
+      "category": "campaign",
+      "title": "「ワイルドキーパー・レイヴキャンペーン」がHQにパワーアップ！",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40542/detail.html",
+      "publishedAt": "2026-12-21T17:00:00+09:00",
+      "schedules": [
+        {
+          "label": "開催期間",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-28T17:00:00+09:00",
+          "end": "2026-12-31T23:59:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月28日（月）17:00頃 ～ 12月31日（木）23:59頃"
+        }
+      ],
+      "summary": "12月28日（月）17:00頃より、ワイルドキーパー・レイヴの強化期間が始まります。期間中は「ワイルドキーパー・レイヴキャンペーン」がHQにパワーアップします。 開催期間： 2026年12月28日（月）17:00頃 ～ 12月31日（木）23:59頃 詳しくは『こちら』をご覧ください。",
+      "subCampaigns": [
+        {
+          "name": "ワイルドキーパー・レイヴキャンペーン-HQ",
+          "wikiUrl": "https://wiki.ffo.jp/html/34918.html"
+        }
+      ]
+    },
+    {
+      "id": "polnews:news27852",
+      "source": "polnews",
+      "category": "maintenance",
+      "title": "ワールド移転サービス メンテナンス作業のお知らせ(12/23)",
+      "url": "https://www.playonline.com/ff11/polnews/news27852.shtml",
+      "publishedAt": "2026-12-21T16:40:30+09:00",
+      "schedules": [
+        {
+          "label": "日時",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-23T16:40:00+09:00",
+          "end": "2026-12-23T17:00:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月23日(水) 16:40より17:00頃まで"
+        }
+      ],
+      "summary": "下記日時におきまして、キャラクターワールド移転サービスのメンテナンス作業を実施いたします。メンテナンス時間中、キャラクターワールド移転サービスをご利用いただくことができません。 お客様にはご迷惑をおかけいたしますが、ご了承いただけますようお願いいたします。 記 日 時：2026年12月23日(水) 16:40より17:00頃まで ※終了予定時刻に関しては、状況により変更する場合が あります。 対 象：キャラクターワールド移転サービスをご利用のお客様"
+    },
+    {
+      "id": "polnews:news27849",
+      "source": "polnews",
+      "category": "maintenance",
+      "title": "アカウント管理システム メンテナンス作業のお知らせ(12/22)",
+      "url": "https://www.playonline.com/ff11/polnews/news27849.shtml",
+      "publishedAt": "2026-12-20T14:00:28+09:00",
+      "schedules": [
+        {
+          "label": "日時",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-22T14:00:00+09:00",
+          "end": "2026-12-22T16:00:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月22日(火) 14:00より16:00頃まで"
+        }
+      ],
+      "summary": "下記日時におきまして、スクウェア・エニックス アカウント管理システムのメンテナンス作業を実施いたします。 メンテナンス作業中、以下の影響がございます。 ・スクウェア・エニックス アカウントを利用して、 プレイオンラインのログイン時にエラーが表示される場合 がある。 ・ファイナルファンタジーXI フォーラムのログイン時に エラーが表示される場合がある。 ・スクウェア・エニックス アカウント管理システムのログイン および各種操作やお手続き時にエラーが表示される場合がある。 お客…"
+    },
+    {
+      "id": "polnews:news27846",
+      "source": "polnews",
+      "category": "update",
+      "title": "ファイナルファンタジーXI 更新のお知らせ(12/18)",
+      "url": "https://www.playonline.com/ff11/polnews/news27846.shtml",
+      "publishedAt": "2026-12-18T15:30:27+09:00",
+      "schedules": [
+        {
+          "label": "日時",
+          "kind": "point",
+          "precision": "datetime",
+          "start": "2026-12-18T15:30:00+09:00",
+          "end": null,
+          "approximate": true,
+          "raw": "2026年12月18日(金) 15:30頃"
+        }
+      ],
+      "summary": "下記日時におきまして、ファイナルファンタジーXIのバージョンアップを実施いたしました。 記 日 時：2026年12月18日(金) 15:30頃 対 象：ファイナルファンタジーXIをご利用のお客様 【主な変更内容】 ■以下の不具合を修正しました。 ・「スターライトハープ」を装備時に呪歌の効果を2つまでかける ことができてしまう。"
+    },
+    {
+      "id": "topics:40538",
+      "source": "topics",
+      "category": "event",
+      "title": "ヴァナ・ディールの異変を再調査せよ",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40538/detail.html",
+      "publishedAt": "2026-12-16T17:01:00+09:00",
+      "schedules": [
+        {
+          "label": "開催期間",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-23T17:00:00+09:00",
+          "end": "2027-01-11T23:59:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月11日（月）23:59頃"
+        }
+      ],
+      "summary": "「ファイナルファンタジーXI」と「ファイナルファンタジーXIV」とのクロスオーバーコンテンツ、\"エコーズ オブ ヴァナ・ディール\"の実装を記念したイベント「ヴァナ・ディールの異変を再調査せよ」の再演を行います。 突如、とある巨大なモンスターが、本来は居ないはずのエリアに姿を現しました。予期せぬ来訪者は周辺環境を乱してしまうかもしれません。冒険者の皆さんで、調査と討伐に向かいましょう！ そのモンスターは、何やら見慣れない素材を落としていくそうです。入手した素材は、各種族装備を…"
+    },
+    {
+      "id": "topics:sqex.to_SW3js",
+      "source": "topics",
+      "category": "notice",
+      "title": "「WE ARE VANA'DIEL」特設サイト更新",
+      "url": "https://sqex.to/SW3js",
+      "publishedAt": "2026-12-16T17:00:00+09:00",
+      "schedules": [],
+      "summary": "12月12 日（土）にお届けした、『A.M.A.N.とLIVE！』第21回のアーカイブが追加されました。放送をもう一度視聴したい方やリアルタイムでの視聴ができなかった方は、どうぞご覧ください！ 詳細は『こちら』。"
+    },
+    {
+      "id": "topics:40532",
+      "source": "topics",
+      "category": "campaign",
+      "title": "冒険者さんずっとずっとありがとうキャンペーン",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40532/detail.html",
+      "publishedAt": "2026-12-14T17:00:00+09:00",
+      "schedules": [
+        {
+          "label": "開催期間",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-21T17:00:00+09:00",
+          "end": "2027-01-31T23:59:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月21日（月）17:00頃 ～ 2027年1月31日（日）23:59頃"
+        }
+      ],
+      "summary": "ヴァナ・ディールでの冒険を楽しんでくださっている皆さんに、日頃の感謝を込めて週ごとの初回ログインに応じて最大4回、アイテムをプレゼントするキャンペーンを開催します。 新米冒険者／復帰者の皆さんにはキャラクターの成長を大きくサポートする「ジュブリーリング」などのアイテムを、普段から遊んでいただいている冒険者の皆さんにはお得なチケットをプレゼント！ 各種アイテムは、本キャンペーンの開催期間中、ゲームにログインすると自動的に配布されます。 ※ログイン時にマイバッグの空きが無かった…",
+      "wikiUrl": "https://wiki.ffo.jp/html/36765.html"
+    },
+    {
+      "id": "topics:40529",
+      "source": "topics",
+      "category": "campaign",
+      "title": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "publishedAt": "2026-12-11T17:00:00+09:00",
+      "schedules": [
+        {
+          "label": "開催期間",
+          "kind": "range",
+          "precision": "datetime",
+          "start": "2026-12-18T17:00:00+09:00",
+          "end": "2027-01-11T23:59:00+09:00",
+          "approximate": true,
+          "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃"
+        }
+      ],
+      "summary": "12月18日（金）17:00頃より、本キャンペーンを開催します。 開催期間： 2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃 詳しくは『こちら』をご覧ください。",
+      "subCampaigns": [
+        {
+          "name": "経験値ステップアップキャンペーン-HQ",
+          "section": "キャラクターが成長しやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34911.html"
+        },
+        {
+          "name": "キャパシティポイントステップアップキャンペーン-HQ",
+          "section": "キャラクターが成長しやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34912.html"
+        },
+        {
+          "name": "モンストロス・プレッジ経験値ステップアップキャンペーン-HQ",
+          "section": "キャラクターが成長しやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34913.html"
+        },
+        {
+          "name": "戦闘／魔法スキル強化キャンペーン",
+          "section": "スキルが上がりやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/37168.html"
+        },
+        {
+          "name": "ファントムクォーツゲットキャンペーン",
+          "section": "コンテンツが遊びやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/40220.html"
+        },
+        {
+          "name": "ワイルドキーパー・レイヴキャンペーン",
+          "section": "コンテンツが遊びやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/31748.html"
+        },
+        {
+          "name": "アビセアキャンペーン",
+          "section": "コンテンツが遊びやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/30971.html"
+        },
+        {
+          "name": "ワークスコール評価アップキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/40161.html"
+        },
+        {
+          "name": "上位ミッションバトルフィールドキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/35421.html"
+        },
+        {
+          "name": "印章バトルフィールド ドロップアイテム追加キャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/30192.html"
+        },
+        {
+          "name": "同盟戦績ボーナスキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/32342.html"
+        },
+        {
+          "name": "ヴォイドウォッチキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34917.html"
+        },
+        {
+          "name": "オーメン兆しの光ダブルアップキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/36618.html"
+        },
+        {
+          "name": "SPダイヤルキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/35462.html"
+        }
+      ],
+      "wikiUrl": "https://wiki.ffo.jp/html/40305.html"
+    },
+    {
+      "id": "topics:sqex.to_zeILh",
+      "source": "topics",
+      "category": "notice",
+      "title": "「2026年『FFXI』冒険者意識調査」結果報告",
+      "url": "https://sqex.to/zeILh",
+      "publishedAt": "2026-12-10T17:00:00+09:00",
+      "schedules": [],
+      "summary": "冒険者の皆さん、かつての冒険者の皆さん、それぞれのFFXIに対する想いをお聞かせくださり、ありがとうございました！ 2026年10月2日（金）～ 18日（日）に実施した、「冒険者意識調査」の結果を共有いたします。 いただいた回答は、今後の開発方針などの参考にいたします。 詳しくは『こちら』をご覧ください。"
+    }
+  ],
+  "events": [
+    {
+      "itemId": "polnews:news27846",
+      "source": "polnews",
+      "category": "update",
+      "itemTitle": "ファイナルファンタジーXI 更新のお知らせ(12/18)",
+      "label": "日時",
+      "url": "https://www.playonline.com/ff11/polnews/news27846.shtml",
+      "kind": "point",
+      "precision": "datetime",
+      "start": "2026-12-18T15:30:00+09:00",
+      "end": null,
+      "approximate": true,
+      "raw": "2026年12月18日(金) 15:30頃",
+      "publishedAt": "2026-12-18T15:30:27+09:00"
+    },
+    {
+      "itemId": "topics:40529",
+      "source": "topics",
+      "category": "campaign",
+      "itemTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "label": "開催期間",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "publishedAt": "2026-12-11T17:00:00+09:00",
+      "wikiUrl": "https://wiki.ffo.jp/html/40305.html",
+      "subCampaigns": [
+        {
+          "name": "経験値ステップアップキャンペーン-HQ",
+          "section": "キャラクターが成長しやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34911.html"
+        },
+        {
+          "name": "キャパシティポイントステップアップキャンペーン-HQ",
+          "section": "キャラクターが成長しやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34912.html"
+        },
+        {
+          "name": "モンストロス・プレッジ経験値ステップアップキャンペーン-HQ",
+          "section": "キャラクターが成長しやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34913.html"
+        },
+        {
+          "name": "戦闘／魔法スキル強化キャンペーン",
+          "section": "スキルが上がりやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/37168.html"
+        },
+        {
+          "name": "ファントムクォーツゲットキャンペーン",
+          "section": "コンテンツが遊びやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/40220.html"
+        },
+        {
+          "name": "ワイルドキーパー・レイヴキャンペーン",
+          "section": "コンテンツが遊びやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/31748.html"
+        },
+        {
+          "name": "アビセアキャンペーン",
+          "section": "コンテンツが遊びやすくなります！",
+          "wikiUrl": "https://wiki.ffo.jp/html/30971.html"
+        },
+        {
+          "name": "ワークスコール評価アップキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/40161.html"
+        },
+        {
+          "name": "上位ミッションバトルフィールドキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/35421.html"
+        },
+        {
+          "name": "印章バトルフィールド ドロップアイテム追加キャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/30192.html"
+        },
+        {
+          "name": "同盟戦績ボーナスキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/32342.html"
+        },
+        {
+          "name": "ヴォイドウォッチキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/34917.html"
+        },
+        {
+          "name": "オーメン兆しの光ダブルアップキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/36618.html"
+        },
+        {
+          "name": "SPダイヤルキャンペーン",
+          "section": "報酬が増えます！",
+          "wikiUrl": "https://wiki.ffo.jp/html/35462.html"
+        }
+      ]
+    },
+    {
+      "itemId": "topics:40532",
+      "source": "topics",
+      "category": "campaign",
+      "itemTitle": "冒険者さんずっとずっとありがとうキャンペーン",
+      "label": "開催期間",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40532/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-21T17:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月21日（月）17:00頃 ～ 2027年1月31日（日）23:59頃",
+      "publishedAt": "2026-12-14T17:00:00+09:00",
+      "wikiUrl": "https://wiki.ffo.jp/html/36765.html"
+    },
+    {
+      "itemId": "polnews:news27849",
+      "source": "polnews",
+      "category": "maintenance",
+      "itemTitle": "アカウント管理システム メンテナンス作業のお知らせ(12/22)",
+      "label": "日時",
+      "url": "https://www.playonline.com/ff11/polnews/news27849.shtml",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-22T14:00:00+09:00",
+      "end": "2026-12-22T16:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月22日(火) 14:00より16:00頃まで",
+      "publishedAt": "2026-12-20T14:00:28+09:00"
+    },
+    {
+      "itemId": "polnews:news27852",
+      "source": "polnews",
+      "category": "maintenance",
+      "itemTitle": "ワールド移転サービス メンテナンス作業のお知らせ(12/23)",
+      "label": "日時",
+      "url": "https://www.playonline.com/ff11/polnews/news27852.shtml",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-23T16:40:00+09:00",
+      "end": "2026-12-23T17:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日(水) 16:40より17:00頃まで",
+      "publishedAt": "2026-12-21T16:40:30+09:00"
+    },
+    {
+      "itemId": "topics:40551",
+      "source": "topics",
+      "category": "campaign",
+      "itemTitle": "年末年始の「ウェルカムバック＆ディスカウントキャンペーン」本日スタート！",
+      "label": "ウェルカムバックキャンペーン",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-23T17:00:00+09:00",
+      "end": "2027-01-06T17:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月6日（水）17:00頃",
+      "publishedAt": "2026-12-23T17:00:00+09:00"
+    },
+    {
+      "itemId": "topics:40551",
+      "source": "topics",
+      "category": "campaign",
+      "itemTitle": "年末年始の「ウェルカムバック＆ディスカウントキャンペーン」本日スタート！",
+      "label": "ディスカウントキャンペーン",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-23T17:00:00+09:00",
+      "end": "2027-01-15T17:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月15日（金）17:00頃",
+      "publishedAt": "2026-12-23T17:00:00+09:00"
+    },
+    {
+      "itemId": "topics:40538",
+      "source": "topics",
+      "category": "event",
+      "itemTitle": "ヴァナ・ディールの異変を再調査せよ",
+      "label": "開催期間",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40538/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-23T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "publishedAt": "2026-12-16T17:01:00+09:00"
+    },
+    {
+      "itemId": "topics:40554",
+      "source": "topics",
+      "category": "event",
+      "itemTitle": "「24.5周年記念ノマドモグボナンザ」当せん番号発表！",
+      "label": "受け渡し期間",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40554/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-24T17:00:00+09:00",
+      "end": "2027-01-07T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月24日（木）17:00頃 ～ 2027年1月7日（木）23:59頃",
+      "publishedAt": "2026-12-24T17:00:00+09:00"
+    },
+    {
+      "itemId": "topics:40542",
+      "source": "topics",
+      "category": "campaign",
+      "itemTitle": "「ワイルドキーパー・レイヴキャンペーン」がHQにパワーアップ！",
+      "label": "開催期間",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40542/detail.html",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-28T17:00:00+09:00",
+      "end": "2026-12-31T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月28日（月）17:00頃 ～ 12月31日（木）23:59頃",
+      "publishedAt": "2026-12-21T17:00:00+09:00",
+      "subCampaigns": [
+        {
+          "name": "ワイルドキーパー・レイヴキャンペーン-HQ",
+          "wikiUrl": "https://wiki.ffo.jp/html/34918.html"
+        }
+      ]
+    },
+    {
+      "itemId": "polnews:news27855",
+      "source": "polnews",
+      "category": "notice",
+      "itemTitle": "年末年始のサポート対応について",
+      "label": "休業期間",
+      "url": "https://www.playonline.com/ff11/polnews/news27855.shtml",
+      "kind": "range",
+      "precision": "date",
+      "start": "2026-12-29",
+      "end": "2027-01-03",
+      "approximate": false,
+      "raw": "2026年12月29日(火)より2027年1月3日(日)まで",
+      "publishedAt": "2026-12-22T12:00:20+09:00"
+    },
+    {
+      "itemId": "polnews:news27856",
+      "source": "polnews",
+      "category": "maintenance",
+      "itemTitle": "月次処理作業実施のお知らせ(12/31)",
+      "label": "日時",
+      "url": "https://www.playonline.com/ff11/polnews/news27856.shtml",
+      "kind": "range",
+      "precision": "datetime",
+      "start": "2026-12-31T23:50:00+09:00",
+      "end": "2027-01-01T02:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月31日(木) 23:50頃より 2027年1月1日(金) 2:00頃まで",
+      "publishedAt": "2026-12-29T23:50:15+09:00"
+    },
+    {
+      "itemId": "topics:40545",
+      "source": "topics",
+      "category": "update",
+      "itemTitle": "次回バージョンアップのお知らせ",
+      "label": "予定時期",
+      "url": "https://www.playonline.com/pcd2/topics/ff11/detail/40545/detail.html",
+      "kind": "approximate",
+      "precision": "month_part",
+      "start": null,
+      "end": null,
+      "approximate": true,
+      "raw": "1月中旬予定",
+      "publishedAt": "2026-12-28T17:00:00+09:00",
+      "approxYear": 2027,
+      "approxMonth": 1,
+      "approxPart": "mid"
+    }
+  ],
+  "ambuscade": {
+    "cycle": "2026-12",
+    "updatedDate": "2026-12-10",
+    "chapter1": "Sextuple Razool Ja（マムージャ族）(5)",
+    "chapter2": "Ibong Adarna（ハルペイア族）(4)",
+    "wikiUrl": "https://wiki.ffo.jp/html/35476.html",
+    "hallmarkUrl": "https://wiki.ffo.jp/html/35531.html",
+    "gallantryUrl": "https://wiki.ffo.jp/html/35562.html",
+    "versionUpdateUrl": "https://wiki.ffo.jp/html/40258.html"
+  },
+  "todos": [
+    {
+      "id": "todo:ambuscade:2026-12:play",
+      "parentId": "ambuscade:2026-12",
+      "parentTitle": "アンバスケード（2026-12）",
+      "sourceEventId": "topics:40545",
+      "kind": "monthly",
+      "title": "アンバスケード消化（2026-12分）",
+      "group": "月次コンテンツ（アンバスケード）",
+      "precision": "date",
+      "start": "2026-12-10",
+      "end": null,
+      "approximate": true,
+      "raw": "2026-12-10 〜 1月中旬予定",
+      "wikiUrl": "https://wiki.ffo.jp/html/35476.html",
+      "links": [
+        {
+          "label": "ホールマーク",
+          "url": "https://wiki.ffo.jp/html/35531.html"
+        },
+        {
+          "label": "ガラントリー",
+          "url": "https://wiki.ffo.jp/html/35562.html"
+        },
+        {
+          "label": "前回更新",
+          "url": "https://wiki.ffo.jp/html/40258.html"
+        }
+      ],
+      "note": "一章: Sextuple Razool Ja（マムージャ族）(5) ／ 二章: Ibong Adarna（ハルペイア族）(4)",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40545/detail.html",
+      "approxYear": 2027,
+      "approxMonth": 1,
+      "approxPart": "mid"
+    },
+    {
+      "id": "todo:ambuscade:2026-12:exchange",
+      "parentId": "ambuscade:2026-12",
+      "parentTitle": "アンバスケード（2026-12）",
+      "sourceEventId": "topics:40545",
+      "kind": "deadline",
+      "title": "アンバスケード報酬の交換（2026-12分）",
+      "group": "月次コンテンツ（アンバスケード）",
+      "note": "次回バージョンアップ前までにホールマーク・ガラントリーを交換",
+      "precision": "month_part",
+      "start": null,
+      "end": null,
+      "approximate": true,
+      "raw": "1月中旬予定",
+      "wikiUrl": "https://wiki.ffo.jp/html/35531.html",
+      "links": [
+        {
+          "label": "アンバスケード",
+          "url": "https://wiki.ffo.jp/html/35476.html"
+        },
+        {
+          "label": "ガラントリー",
+          "url": "https://wiki.ffo.jp/html/35562.html"
+        }
+      ],
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40545/detail.html",
+      "approxYear": 2027,
+      "approxMonth": 1,
+      "approxPart": "mid"
+    },
+    {
+      "id": "todo:polnews:news27846:update:2026-12-18T15:30:00+09:00",
+      "parentId": "polnews:news27846",
+      "parentTitle": "ファイナルファンタジーXI 更新のお知らせ(12/18)",
+      "sourceEventId": "polnews:news27846",
+      "kind": "ops",
+      "title": "ファイナルファンタジーXI 更新のお知らせ(12/18)",
+      "precision": "datetime",
+      "start": "2026-12-18T15:30:00+09:00",
+      "end": null,
+      "approximate": true,
+      "raw": "2026年12月18日(金) 15:30頃",
+      "officialUrl": "https://www.playonline.com/ff11/polnews/news27846.shtml"
+    },
+    {
+      "id": "todo:topics:40529:sub:経験値ステップアップキャンペーン-HQ",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "経験値ステップアップキャンペーン-HQ",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "キャラクターが成長しやすくなります！",
+      "wikiUrl": "https://wiki.ffo.jp/html/34911.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:キャパシティポイントステップアップキャンペーン-HQ",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "キャパシティポイントステップアップキャンペーン-HQ",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "キャラクターが成長しやすくなります！",
+      "wikiUrl": "https://wiki.ffo.jp/html/34912.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:モンストロス・プレッジ経験値ステップアップキャンペーン-HQ",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "モンストロス・プレッジ経験値ステップアップキャンペーン-HQ",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "キャラクターが成長しやすくなります！",
+      "wikiUrl": "https://wiki.ffo.jp/html/34913.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:戦闘／魔法スキル強化キャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "戦闘／魔法スキル強化キャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "スキルが上がりやすくなります！",
+      "wikiUrl": "https://wiki.ffo.jp/html/37168.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:ファントムクォーツゲットキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "ファントムクォーツゲットキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "コンテンツが遊びやすくなります！",
+      "wikiUrl": "https://wiki.ffo.jp/html/40220.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:ワイルドキーパー・レイヴキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "ワイルドキーパー・レイヴキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "コンテンツが遊びやすくなります！",
+      "wikiUrl": "https://wiki.ffo.jp/html/31748.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:アビセアキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "アビセアキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "コンテンツが遊びやすくなります！",
+      "wikiUrl": "https://wiki.ffo.jp/html/30971.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:ワークスコール評価アップキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "ワークスコール評価アップキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "報酬が増えます！",
+      "wikiUrl": "https://wiki.ffo.jp/html/40161.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:上位ミッションバトルフィールドキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "上位ミッションバトルフィールドキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "報酬が増えます！",
+      "wikiUrl": "https://wiki.ffo.jp/html/35421.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:印章バトルフィールド ドロップアイテム追加キャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "印章バトルフィールド ドロップアイテム追加キャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "報酬が増えます！",
+      "wikiUrl": "https://wiki.ffo.jp/html/30192.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:同盟戦績ボーナスキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "同盟戦績ボーナスキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "報酬が増えます！",
+      "wikiUrl": "https://wiki.ffo.jp/html/32342.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:ヴォイドウォッチキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "ヴォイドウォッチキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "報酬が増えます！",
+      "wikiUrl": "https://wiki.ffo.jp/html/34917.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:オーメン兆しの光ダブルアップキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "オーメン兆しの光ダブルアップキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "報酬が増えます！",
+      "wikiUrl": "https://wiki.ffo.jp/html/36618.html"
+    },
+    {
+      "id": "todo:topics:40529:sub:SPダイヤルキャンペーン",
+      "parentId": "topics:40529",
+      "parentTitle": "年末年始はヴァナで冒険三昧！ 育成＆装備強化応援キャンペーン",
+      "sourceEventId": "topics:40529",
+      "kind": "campaign",
+      "title": "SPダイヤルキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html",
+      "group": "報酬が増えます！",
+      "wikiUrl": "https://wiki.ffo.jp/html/35462.html"
+    },
+    {
+      "id": "todo:topics:40532:deadline:開催期間",
+      "parentId": "topics:40532",
+      "parentTitle": "冒険者さんずっとずっとありがとうキャンペーン",
+      "sourceEventId": "topics:40532",
+      "kind": "deadline",
+      "title": "冒険者さんずっとずっとありがとうキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-21T17:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月21日（月）17:00頃 ～ 2027年1月31日（日）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40532/detail.html",
+      "note": "週ごとの初回ログインでアイテム受取",
+      "wikiUrl": "https://wiki.ffo.jp/html/36765.html"
+    },
+    {
+      "id": "todo:polnews:news27849:maint:2026-12-22T14:00:00+09:00",
+      "parentId": "polnews:news27849",
+      "parentTitle": "アカウント管理システム メンテナンス作業のお知らせ(12/22)",
+      "sourceEventId": "polnews:news27849",
+      "kind": "ops",
+      "title": "アカウント管理システム メンテナンス作業のお知らせ(12/22)",
+      "note": "開始前のログアウト・手続き確認",
+      "precision": "datetime",
+      "start": "2026-12-22T14:00:00+09:00",
+      "end": "2026-12-22T16:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月22日(火) 14:00より16:00頃まで",
+      "officialUrl": "https://www.playonline.com/ff11/polnews/news27849.shtml"
+    },
+    {
+      "id": "todo:polnews:news27852:maint:2026-12-23T16:40:00+09:00",
+      "parentId": "polnews:news27852",
+      "parentTitle": "ワールド移転サービス メンテナンス作業のお知らせ(12/23)",
+      "sourceEventId": "polnews:news27852",
+      "kind": "ops",
+      "title": "ワールド移転サービス メンテナンス作業のお知らせ(12/23)",
+      "note": "開始前のログアウト・手続き確認",
+      "precision": "datetime",
+      "start": "2026-12-23T16:40:00+09:00",
+      "end": "2026-12-23T17:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日(水) 16:40より17:00頃まで",
+      "officialUrl": "https://www.playonline.com/ff11/polnews/news27852.shtml"
+    },
+    {
+      "id": "todo:topics:40551:service:ウェルカムバックキャンペーン",
+      "parentId": "topics:40551",
+      "parentTitle": "年末年始の「ウェルカムバック＆ディスカウントキャンペーン」本日スタート！",
+      "sourceEventId": "topics:40551",
+      "kind": "service",
+      "title": "ウェルカムバックキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-23T17:00:00+09:00",
+      "end": "2027-01-06T17:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月6日（水）17:00頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html"
+    },
+    {
+      "id": "todo:topics:40551:service:ディスカウントキャンペーン",
+      "parentId": "topics:40551",
+      "parentTitle": "年末年始の「ウェルカムバック＆ディスカウントキャンペーン」本日スタート！",
+      "sourceEventId": "topics:40551",
+      "kind": "service",
+      "title": "ディスカウントキャンペーン",
+      "precision": "datetime",
+      "start": "2026-12-23T17:00:00+09:00",
+      "end": "2027-01-15T17:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月15日（金）17:00頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html"
+    },
+    {
+      "id": "todo:topics:40538:event:開催期間",
+      "parentId": "topics:40538",
+      "parentTitle": "ヴァナ・ディールの異変を再調査せよ",
+      "sourceEventId": "topics:40538",
+      "kind": "event",
+      "title": "ヴァナ・ディールの異変を再調査せよ",
+      "precision": "datetime",
+      "start": "2026-12-23T17:00:00+09:00",
+      "end": "2027-01-11T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月23日（水）17:00頃 ～ 2027年1月11日（月）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40538/detail.html"
+    },
+    {
+      "id": "todo:topics:40554:deadline:受け渡し期間",
+      "parentId": "topics:40554",
+      "parentTitle": "「24.5周年記念ノマドモグボナンザ」当せん番号発表！",
+      "sourceEventId": "topics:40554",
+      "kind": "deadline",
+      "title": "「24.5周年記念ノマドモグボナンザ」当せん番号発表！（受け渡し期間）",
+      "precision": "datetime",
+      "start": "2026-12-24T17:00:00+09:00",
+      "end": "2027-01-07T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月24日（木）17:00頃 ～ 2027年1月7日（木）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40554/detail.html",
+      "note": "期限までに Bonanza Moogle から賞品・賞金を受取"
+    },
+    {
+      "id": "todo:topics:40542:sub:ワイルドキーパー・レイヴキャンペーン-HQ",
+      "parentId": "topics:40542",
+      "parentTitle": "「ワイルドキーパー・レイヴキャンペーン」がHQにパワーアップ！",
+      "sourceEventId": "topics:40542",
+      "kind": "campaign",
+      "title": "ワイルドキーパー・レイヴキャンペーン-HQ",
+      "precision": "datetime",
+      "start": "2026-12-28T17:00:00+09:00",
+      "end": "2026-12-31T23:59:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月28日（月）17:00頃 ～ 12月31日（木）23:59頃",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40542/detail.html",
+      "wikiUrl": "https://wiki.ffo.jp/html/34918.html"
+    },
+    {
+      "id": "todo:polnews:news27856:maint:2026-12-31T23:50:00+09:00",
+      "parentId": "polnews:news27856",
+      "parentTitle": "月次処理作業実施のお知らせ(12/31)",
+      "sourceEventId": "polnews:news27856",
+      "kind": "ops",
+      "title": "月次処理作業実施のお知らせ(12/31)",
+      "note": "開始前のログアウト・手続き確認",
+      "precision": "datetime",
+      "start": "2026-12-31T23:50:00+09:00",
+      "end": "2027-01-01T02:00:00+09:00",
+      "approximate": true,
+      "raw": "2026年12月31日(木) 23:50頃より 2027年1月1日(金) 2:00頃まで",
+      "officialUrl": "https://www.playonline.com/ff11/polnews/news27856.shtml"
+    },
+    {
+      "id": "todo:topics:40545:update:1",
+      "parentId": "topics:40545",
+      "parentTitle": "次回バージョンアップのお知らせ",
+      "sourceEventId": "topics:40545",
+      "kind": "ops",
+      "title": "次回バージョンアップのお知らせ",
+      "precision": "month_part",
+      "start": null,
+      "end": null,
+      "approximate": true,
+      "raw": "1月中旬予定",
+      "officialUrl": "https://www.playonline.com/pcd2/topics/ff11/detail/40545/detail.html",
+      "note": "月次リセットあり（アンバスケード報酬・ポイント等に注意）",
+      "approxYear": 2027,
+      "approxMonth": 1,
+      "approxPart": "mid"
+    }
+  ]
+}

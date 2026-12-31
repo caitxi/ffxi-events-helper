@@ -1,0 +1,207 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ffxi-events-helper//PlayOnline RSS Schedule//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FFXI Events Helper
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:polnews-news27846-789c5c33e84209f2@ffxi-events-helper.local
+DTSTAMP:20261218T063027Z
+DTSTART:20261218T063000Z
+SUMMARY:ファイナルファンタジーXI 更新のお知らせ(12/18)
+DESCRIPTION:種別: アップデート\n項目: 日時\n期間表記: 2026
+ 年12月18日(金) 15:30頃\n※開始・終了時刻は前後する可能
+ 性があります。\n出典: PlayOnline INFORMATION\n公式ページ: ht
+ tps://www.playonline.com/ff11/polnews/news27846.shtml
+CATEGORIES:アップデート
+URL:https://www.playonline.com/ff11/polnews/news27846.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40529-52d946c3726042cb@ffxi-events-helper.local
+DTSTAMP:20261211T080000Z
+DTSTART:20261218T080000Z
+DTEND:20270111T145900Z
+SUMMARY:年末年始はヴァナで冒険三昧！ 育成＆装備強化応
+ 援キャンペーン
+DESCRIPTION:種別: キャンペーン\n項目: 開催期間\n期間表記:
+  2026年12月18日（金）17:00頃 ～ 2027年1月11日（月）23:59頃\
+ n※開始・終了時刻は前後する可能性があります。\n対
+ 象キャンペーン (14件):\n・経験値ステップアップキャン
+ ペーン-HQ\n・キャパシティポイントステップアップキャ
+ ンペーン-HQ\n・モンストロス・プレッジ経験値ステップ
+ アップキャンペーン-HQ\n・戦闘／魔法スキル強化キャン
+ ペーン\n・ファントムクォーツゲットキャンペーン\n・
+ ワイルドキーパー・レイヴキャンペーン\n・アビセアキ
+ ャンペーン\n・ワークスコール評価アップキャンペーン
+ \n・上位ミッションバトルフィールドキャンペーン\n・
+ 印章バトルフィールド ドロップアイテム追加キャンペ
+ ーン\n・同盟戦績ボーナスキャンペーン\n・ヴォイドウ
+ ォッチキャンペーン\n・オーメン兆しの光ダブルアップ
+ キャンペーン\n・SPダイヤルキャンペーン\nFF11用語辞典:
+  https://wiki.ffo.jp/html/40305.html\n出典: PlayOnline TOPICS\n公式ペ
+ ージ: https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.ht
+ ml
+CATEGORIES:キャンペーン
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40529/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40532-88ec409b86d25b42@ffxi-events-helper.local
+DTSTAMP:20261214T080000Z
+DTSTART:20261221T080000Z
+DTEND:20270131T145900Z
+SUMMARY:冒険者さんずっとずっとありがとうキャンペーン
+DESCRIPTION:種別: キャンペーン\n項目: 開催期間\n期間表記:
+  2026年12月21日（月）17:00頃 ～ 2027年1月31日（日）23:59頃\
+ n※開始・終了時刻は前後する可能性があります。\nFF11
+ 用語辞典: https://wiki.ffo.jp/html/36765.html\n出典: PlayOnline TOPI
+ CS\n公式ページ: https://www.playonline.com/pcd2/topics/ff11/detail/40
+ 532/detail.html
+CATEGORIES:キャンペーン
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40532/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polnews-news27849-c441fefeff3182fa@ffxi-events-helper.local
+DTSTAMP:20261220T050028Z
+DTSTART:20261222T050000Z
+DTEND:20261222T070000Z
+SUMMARY:アカウント管理システム メンテナンス作業のお知
+ らせ(12/22)
+DESCRIPTION:種別: メンテナンス\n項目: 日時\n期間表記: 2026
+ 年12月22日(火) 14:00より16:00頃まで\n※開始・終了時刻は
+ 前後する可能性があります。\n出典: PlayOnline INFORMATION\n
+ 公式ページ: https://www.playonline.com/ff11/polnews/news27849.shtml
+CATEGORIES:メンテナンス
+URL:https://www.playonline.com/ff11/polnews/news27849.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polnews-news27852-acf4dae6ad1b6316@ffxi-events-helper.local
+DTSTAMP:20261221T074030Z
+DTSTART:20261223T074000Z
+DTEND:20261223T080000Z
+SUMMARY:ワールド移転サービス メンテナンス作業のお知ら
+ せ(12/23)
+DESCRIPTION:種別: メンテナンス\n項目: 日時\n期間表記: 2026
+ 年12月23日(水) 16:40より17:00頃まで\n※開始・終了時刻は
+ 前後する可能性があります。\n出典: PlayOnline INFORMATION\n
+ 公式ページ: https://www.playonline.com/ff11/polnews/news27852.shtml
+CATEGORIES:メンテナンス
+URL:https://www.playonline.com/ff11/polnews/news27852.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40551-724db5b25355c2c8@ffxi-events-helper.local
+DTSTAMP:20261223T080000Z
+DTSTART:20261223T080000Z
+DTEND:20270106T080000Z
+SUMMARY:年末年始の「ウェルカムバック＆ディスカウント
+ キャンペーン」本日スタート！（ウェルカムバックキ
+ ャンペーン）
+DESCRIPTION:種別: キャンペーン\n項目: ウェルカムバックキ
+ ャンペーン\n期間表記: 2026年12月23日（水）17:00頃 ～ 2027
+ 年1月6日（水）17:00頃\n※開始・終了時刻は前後する可
+ 能性があります。\n出典: PlayOnline TOPICS\n公式ページ: http
+ s://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html
+CATEGORIES:キャンペーン
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40551-967b9003cc526e94@ffxi-events-helper.local
+DTSTAMP:20261223T080000Z
+DTSTART:20261223T080000Z
+DTEND:20270115T080000Z
+SUMMARY:年末年始の「ウェルカムバック＆ディスカウント
+ キャンペーン」本日スタート！（ディスカウントキャ
+ ンペーン）
+DESCRIPTION:種別: キャンペーン\n項目: ディスカウントキャ
+ ンペーン\n期間表記: 2026年12月23日（水）17:00頃 ～ 2027年
+ 1月15日（金）17:00頃\n※開始・終了時刻は前後する可能
+ 性があります。\n出典: PlayOnline TOPICS\n公式ページ: https:/
+ /www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html
+CATEGORIES:キャンペーン
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40551/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40538-38b4f83f3d6c59ea@ffxi-events-helper.local
+DTSTAMP:20261216T080100Z
+DTSTART:20261223T080000Z
+DTEND:20270111T145900Z
+SUMMARY:ヴァナ・ディールの異変を再調査せよ
+DESCRIPTION:種別: イベント\n項目: 開催期間\n期間表記: 2026
+ 年12月23日（水）17:00頃 ～ 2027年1月11日（月）23:59頃\n※
+ 開始・終了時刻は前後する可能性があります。\n出典: P
+ layOnline TOPICS\n公式ページ: https://www.playonline.com/pcd2/topics/
+ ff11/detail/40538/detail.html
+CATEGORIES:イベント
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40538/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40554-8771883009f852fe@ffxi-events-helper.local
+DTSTAMP:20261224T080000Z
+DTSTART:20261224T080000Z
+DTEND:20270107T145900Z
+SUMMARY:「24.5周年記念ノマドモグボナンザ」当せん番号発
+ 表！（受け渡し期間）
+DESCRIPTION:種別: イベント\n項目: 受け渡し期間\n期間表記:
+  2026年12月24日（木）17:00頃 ～ 2027年1月7日（木）23:59頃\n
+ ※開始・終了時刻は前後する可能性があります。\n出典
+ : PlayOnline TOPICS\n公式ページ: https://www.playonline.com/pcd2/topi
+ cs/ff11/detail/40554/detail.html
+CATEGORIES:イベント
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40554/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:topics-40542-b965361fa0de5b99@ffxi-events-helper.local
+DTSTAMP:20261221T080000Z
+DTSTART:20261228T080000Z
+DTEND:20261231T145900Z
+SUMMARY:「ワイルドキーパー・レイヴキャンペーン」がHQ
+ にパワーアップ！
+DESCRIPTION:種別: キャンペーン\n項目: 開催期間\n期間表記:
+  2026年12月28日（月）17:00頃 ～ 12月31日（木）23:59頃\n※
+ 開始・終了時刻は前後する可能性があります。\n対象キ
+ ャンペーン (1件):\n・ワイルドキーパー・レイヴキャン
+ ペーン-HQ\n出典: PlayOnline TOPICS\n公式ページ: https://www.play
+ online.com/pcd2/topics/ff11/detail/40542/detail.html
+CATEGORIES:キャンペーン
+URL:https://www.playonline.com/pcd2/topics/ff11/detail/40542/detail.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polnews-news27855-d47d727d7485840b@ffxi-events-helper.local
+DTSTAMP:20261222T030020Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270104
+SUMMARY:年末年始のサポート対応について（休業期間）
+DESCRIPTION:種別: お知らせ\n項目: 休業期間\n期間表記: 2026
+ 年12月29日(火)より2027年1月3日(日)まで\n出典: PlayOnline INF
+ ORMATION\n公式ページ: https://www.playonline.com/ff11/polnews/news278
+ 55.shtml
+CATEGORIES:お知らせ
+URL:https://www.playonline.com/ff11/polnews/news27855.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polnews-news27856-27a885d82a2c7326@ffxi-events-helper.local
+DTSTAMP:20261229T145015Z
+DTSTART:20261231T145000Z
+DTEND:20261231T170000Z
+SUMMARY:月次処理作業実施のお知らせ(12/31)
+DESCRIPTION:種別: メンテナンス\n項目: 日時\n期間表記: 2026
+ 年12月31日(木) 23:50頃より 2027年1月1日(金) 2:00頃まで\n※
+ 開始・終了時刻は前後する可能性があります。\n出典: P
+ layOnline INFORMATION\n公式ページ: https://www.playonline.com/ff11/po
+ lnews/news27856.shtml
+CATEGORIES:メンテナンス
+URL:https://www.playonline.com/ff11/polnews/news27856.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

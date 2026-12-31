@@ -1,0 +1,38 @@
+# Node.js / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.node_repl_history
+*.tgz
+
+# TypeScript / Test artifacts
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini

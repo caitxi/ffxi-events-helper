@@ -1,0 +1,8 @@
+# Normalize text files to LF by default
+* text=auto eol=lf
+
+# RFC 5545 iCalendar files require CRLF line endings
+*.ics text eol=crlf
+
+# Preserve exact line endings in raw RSS/HTML test fixtures
+test/fixtures/** -text

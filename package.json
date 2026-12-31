@@ -1,0 +1,22 @@
+{
+  "name": "ffxi-events-helper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Extract FINAL FANTASY XI campaigns, events, deadlines, maintenance, and updates into JSON/iCal with a standalone web viewer.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.ts",
+    "typecheck": "tsc",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=26.0.0"
+  }
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/">
+  <channel rdf:about="http://www.playonline.com/ff11/polnews/news.xml">
+    <title>ファイナルファンタジーXI 公式サイト インフォメーション</title>
+    <link>http://www.playonline.com/ff11/index.shtml</link>
+    <dc:source resource="http://www.playonline.com/ff11/index.shtml" />
+    <description>「ファイナルファンタジーXI」のメンテナンス情報やアップデート情報など、最新ニュースをお届けします</description>
+    <dc:language>ja</dc:language>
+    <items>
+      <rdf:Seq>
+        <rdf:li resource="http://www.playonline.com/ff11/polnews/news27856.shtml" />
+        <rdf:li resource="http://www.playonline.com/ff11/polnews/news27855.shtml" />
+        <rdf:li resource="http://www.playonline.com/ff11/polnews/news27852.shtml" />
+        <rdf:li resource="http://www.playonline.com/ff11/polnews/news27849.shtml" />
+        <rdf:li resource="http://www.playonline.com/ff11/polnews/news27846.shtml" />
+      </rdf:Seq>
+    </items>
+  </channel>
+  <item rdf:about="http://www.playonline.com/ff11/polnews/news27856.shtml">
+    <title>月次処理作業実施のお知らせ(12/31)</title>
+    <link>http://www.playonline.com/ff11/polnews/news27856.shtml</link>
+    <description><![CDATA[下記日時におきまして、入退会等を管理しているサーバーの月次処理作業を実施いたします。<br>この間、「スクウェア・エニックス アカウント」へ移行されていない場合、プレイオンラインの退会のお手続きができません。<br><br>なお、現在登録されている支払方法が無効になっているなど、お支払い方法の変更が必要な場合、たとえゲームをプレイ中であっても月次処理時間中に自動的にコンテンツIDが解約され、ゲームから切断されます。継続してのご利用を希望される場合は、「スクウェア・エニックス アカウント」への移行手続きを行ってくださいますようお願いいたします。<br><br>※すでに「スクウェア・エニックス アカウント」へ移行されている場合は影響ありません。<br><br>お客様にはご不便をおかけいたしますが、ご理解とご協力をよろしくお願い申し上げます。<br><br>　　　　　　　　　　　　　記<br><br>日　時：2026年12月31日(木) 23:50頃より<br>　　　　2027年1月1日(金) 2:00頃まで<br><br>　　　　※終了予定時刻に関しては、状況により変更する<br>　　　　　場合があります。<br><br>対　象：プレイオンラインをご利用のお客様で、<br>　　　　「スクウェア・エニックス アカウント」への移行が<br>　　　　お済みでないお客様<br><br>内　容：月次処理に伴う作業<br><br>　　　　※上記手続き以外のプレイオンライン、および<br>　　　　　プレイオンライン各コンテンツなどのサービスは<br>　　　　　通常どおりご利用いただけます。]]></description>
+    <dc:date>Tue, 29 Dec 2026 23:50:15 JST</dc:date>
+  </item>
+  <item rdf:about="http://www.playonline.com/ff11/polnews/news27855.shtml">
+    <title>年末年始のサポート対応について</title>
+    <link>http://www.playonline.com/ff11/polnews/news27855.shtml</link>
+    <description><![CDATA[年末年始のサポート対応に関しまして、下記のとおりご案内させていただきます。<br><br>■電話窓口およびチャットサポート窓口<br>休業期間：2026年12月29日(火)より2027年1月3日(日)まで<br><br>■メール対応窓口<br>年末年始もメール対応は行いますが、回答に時間を要する場合がありますので、あらかじめご了承ください。<br><br>■ゲームマスター(ゲーム内サポート)<br>年末年始も平常どおり24時間サポートを行います。<br><br>※郵便物・宅配物の取扱いについて<br>年末年始の弊社サポート宛の郵便物・宅配物は、郵便局・宅配業者事業所留め扱いとなります。<br>弊社への配達は2027年1月4日(月)以降となります。<br><br>スクウェア・エニックス サポートセンター<br>プレイオンライン：<a href="https://sqex.to/njehh" target="_blank">https://sqex.to/njehh</a><br>ファイナルファンタジーXI：<a href="https://sqex.to/o2e8B" target="_blank">https://sqex.to/o2e8B</a>]]></description>
+    <dc:date>Tue, 22 Dec 2026 12:00:20 JST</dc:date>
+  </item>
+  <item rdf:about="http://www.playonline.com/ff11/polnews/news27852.shtml">
+    <title>ワールド移転サービス メンテナンス作業のお知らせ(12/23)</title>
+    <link>http://www.playonline.com/ff11/polnews/news27852.shtml</link>
+    <description><![CDATA[下記日時におきまして、キャラクターワールド移転サービスのメンテナンス作業を実施いたします。メンテナンス時間中、キャラクターワールド移転サービスをご利用いただくことができません。<br><br>お客様にはご迷惑をおかけいたしますが、ご了承いただけますようお願いいたします。<br><br>　　　　　　　　　　　　　記<br><br>日　時：2026年12月23日(水) 16:40より17:00頃まで<br>　　　　※終了予定時刻に関しては、状況により変更する場合が<br>　　　　　あります。<br><br>対　象：キャラクターワールド移転サービスをご利用のお客様]]></description>
+    <dc:date>Mon, 21 Dec 2026 16:40:30 JST</dc:date>
+  </item>
+  <item rdf:about="http://www.playonline.com/ff11/polnews/news27849.shtml">
+    <title>アカウント管理システム メンテナンス作業のお知らせ(12/22)</title>
+    <link>http://www.playonline.com/ff11/polnews/news27849.shtml</link>
+    <description><![CDATA[下記日時におきまして、スクウェア・エニックス アカウント管理システムのメンテナンス作業を実施いたします。<br>メンテナンス作業中、以下の影響がございます。<br><br>・スクウェア・エニックス アカウントを利用して、<br>　プレイオンラインのログイン時にエラーが表示される場合<br>　がある。<br>・ファイナルファンタジーXI フォーラムのログイン時に<br>　エラーが表示される場合がある。<br>・スクウェア・エニックス アカウント管理システムのログイン<br>　および各種操作やお手続き時にエラーが表示される場合がある。<br><br>お客様にはご迷惑をおかけいたしますが、ご了承くださいますようお願いいたします。<br><br>　　　　　　　　　　　　　記<br><br>日　時：2026年12月22日(火) 14:00より16:00頃まで<br>　　　　※終了予定時刻に関しては、状況により変更する場合があります。<br><br>内　容：スクウェア・エニックス アカウント管理システムのシステムメンテナンス作業<br><br>対　象：・プレイオンラインをご利用のお客様<br>　　　　・ファイナルファンタジーXIをご利用のお客様<br>　　　　・ファイナルファンタジーXI フォーラムをご利用の<br>　　　　　お客様<br>　　　　・スクウェア・エニックス アカウント管理システムを<br>　　　　　ご利用のお客様]]></description>
+    <dc:date>Sun, 20 Dec 2026 14:00:28 JST</dc:date>
+  </item>
+  <item rdf:about="http://www.playonline.com/ff11/polnews/news27846.shtml">
+    <title>ファイナルファンタジーXI 更新のお知らせ(12/18)</title>
+    <link>http://www.playonline.com/ff11/polnews/news27846.shtml</link>
+    <description><![CDATA[下記日時におきまして、ファイナルファンタジーXIのバージョンアップを実施いたしました。<br><br>　　　　　　　　　　　　　記<br><br>日　時：2026年12月18日(金) 15:30頃<br><br>対　象：ファイナルファンタジーXIをご利用のお客様<br><br>【主な変更内容】<br><br>■以下の不具合を修正しました。<br>・「スターライトハープ」を装備時に呪歌の効果を2つまでかける<br>　ことができてしまう。]]></description>
+    <dc:date>Fri, 18 Dec 2026 15:30:27 JST</dc:date>
+  </item>
+</rdf:RDF>
+
